@@ -24,3 +24,17 @@ abstract class Person {
     public abstract String interview();
 
 }
+
+abstract class SchoolCharacter extends Person {
+
+    private String role;
+
+    public SchoolCharacter(String name, int age, String role) {
+        super(name, age);
+        this.role = role;
+    }
+
+    public String getRole() {
+        return role;
+    }
+}
