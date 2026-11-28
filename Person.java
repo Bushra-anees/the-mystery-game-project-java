@@ -1,3 +1,7 @@
+# the-mystery-game-project-java
+import java.util.ArrayList;
+import java.util.Scanner;
+
 abstract class Person {
 
     private String name;
